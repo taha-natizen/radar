@@ -2,9 +2,10 @@ import sys,base64,subprocess,os
 from playwright.sync_api import sync_playwright
 name=sys.argv[1];stills=[float(a) for a in sys.argv[2:]]
 with sync_playwright() as p:
-    b=p.chromium.launch(executable_path='/opt/google/chrome/chrome',args=['--no-sandbox','--allow-file-access-from-files']);g=b.new_page(viewport={'width':1080,'height':1350})
+    b=p.chromium.launch(executable_path='/opt/google/chrome/chrome',args=['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader','--allow-file-access-from-files']);g=b.new_page(viewport={'width':1080,'height':1350})
     g.on('pageerror',lambda e:print('ERR',e));g.goto(f'file://{os.path.dirname(os.path.abspath(__file__))}/{name}.html')
     g.evaluate("async()=>{for(const f of document.fonts)await f.load();if(window.thumbs)thumbs();else if(typeof thumbs!='undefined')thumbs()}")
+    g.evaluate('window.ready')
     D=g.evaluate('DUR');sh=lambda t:base64.b64decode(g.evaluate(f"(draw({t}),c.toDataURL('image/jpeg',.95).split(',')[1])"))
     if stills:
         from PIL import Image;import io
