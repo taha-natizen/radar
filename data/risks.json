@@ -1,0 +1,92 @@
+{
+ "items": [
+  {
+   "id": "fake",
+   "p": 90,
+   "name": "Подделки людей станут обычным мошенничеством",
+   "sign": "Звонок «от близкого» или «от банка» с просьбой действовать срочно.",
+   "act": "Договорись с семьёй о кодовом слове. Любую просьбу о деньгах проверяй вторым каналом."
+  },
+  {
+   "id": "food",
+   "p": 60,
+   "name": "Еда заметно подорожает",
+   "sign": "Засухи, дорогие удобрения. Всемирный банк ждёт около 7%, самый мрачный сценарий Schroders доходит до 50%.",
+   "act": "Заложи рост в личный бюджет. Не строй продукт на тонкой марже с доставкой еды.",
+   "src": [
+    {
+     "src": "Kursiv об The Economist",
+     "url": "https://uz.kursiv.media/en/2026-11-17/economist-2027-world-crisis/"
+    },
+    {
+     "src": "ENM News о прогнозе Schroders",
+     "url": "https://enmnews.com/2026/12/26/five-shocks-could-rattle-world-economy-2027"
+    }
+   ]
+  },
+  {
+   "id": "bubble",
+   "p": 40,
+   "name": "ИИ-пузырь лопнет резко",
+   "sign": "Крупная компания не может занять денег на дата-центр. Сервисы закрываются или резко дорожают.",
+   "act": "Имей замену каждому платному ИИ-сервису. Не вкладывай в одну тему всё, что есть.",
+   "src": [
+    {
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/12/11/stocks-ai-financing-data-centers-texas-dont-have-customers/"
+    },
+    {
+     "src": "Washington Post",
+     "url": "https://www.washingtonpost.com/technology/2026/12/20/economists-fed-are-worried-ai-boom-is-bubble-set-burst/"
+    }
+   ]
+  },
+  {
+   "id": "gulf",
+   "p": 40,
+   "name": "Война в Заливе разгорится снова",
+   "sign": "Нефть выше $110, перевозчики меняют маршруты.",
+   "act": "Билеты и крупные покупки техники планируй заранее, а не в последний момент.",
+   "src": [
+    {
+     "src": "CFR",
+     "url": "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026"
+    },
+    {
+     "src": "Reuters, BOE Report",
+     "url": "https://boereport.com/2026/12/22/oil-prices-up-more-than-3-on-escalating-middle-east-attacks/"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "p": 35,
+   "name": "Кибератака остановит что-то важное в Европе",
+   "sign": "Сбои у банков, больниц или энергетиков в нескольких городах сразу.",
+   "act": "Двухфакторный вход, менеджер паролей, копия данных офлайн, немного наличных дома.",
+   "src": [
+    {
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/12/11/stocks-ai-financing-data-centers-texas-dont-have-customers/"
+    },
+    {
+     "src": "CFR",
+     "url": "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026"
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "p": 30,
+   "name": "Торговое перемирие США и Китая сорвётся",
+   "sign": "Запрет на вывоз редких металлов, новые пошлины после 10 июля.",
+   "act": "Не откладывай замену рабочего ноутбука на осень, если она всё равно нужна.",
+   "src": [
+    {
+     "src": "The Next Web",
+     "url": "https://thenextweb.com/news/us-china-trade-truce-july-2027-chip-bill"
+    }
+   ]
+  }
+ ]
+}

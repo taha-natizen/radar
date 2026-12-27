@@ -1,0 +1,40 @@
+{
+ "items": [
+  {
+   "title": "Десять главных событий 2026 года",
+   "why": "Лучший короткий обзор, чтобы увидеть год целиком. Начни с него.",
+   "src": "CFR",
+   "url": "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026"
+  },
+  {
+   "title": "Почему планка для новичков растёт",
+   "why": "Про то, какие навыки ценят на самом деле. Полезно для твоего портфолио.",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/08/young-workers-ai-entry-level-software-jobs-bar-going-up-burning-glass-girls-who-code/"
+  },
+  {
+   "title": "Что вошло и не вошло в перемирие США и Китая",
+   "why": "Короткий разбор главного торгового спора мира.",
+   "src": "The Next Web",
+   "url": "https://thenextweb.com/news/us-china-trade-truce-july-2027-chip-bill"
+  },
+  {
+   "title": "Сто самых популярных ИИ-приложений",
+   "why": "За что обычные люди уже платят. Помни, что автор сам вкладывает деньги в эти компании.",
+   "src": "a16z",
+   "url": "https://a16z.com/100-gen-ai-apps-7/"
+  },
+  {
+   "title": "Медицинские прорывы 2026 года",
+   "why": "Хорошие новости с цифрами и без восторгов.",
+   "src": "Saloni Dattani",
+   "url": "https://scientificdiscovery.dev/p/medical-breakthroughs-in-2026"
+  },
+  {
+   "title": "Какие стартапы ищет Y Combinator",
+   "why": "Тринадцать запросов и маленькая версия каждого для одного человека.",
+   "src": "StartupIdeasDB о YC",
+   "url": "https://startupideasdb.com/blog/yc-requests-for-startups-fall-2026"
+  }
+ ]
+}
