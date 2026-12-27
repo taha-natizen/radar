@@ -52,7 +52,12 @@ const paint=t=>{const w=aw,h=ah,d=Math.min(devicePixelRatio||1,1.5);if(w<2||h<2)
  const z0=Math.max(14,h*.075);c.fillStyle='#141414';c.fillRect(x0-z0/2,y0-z0/2,z0,z0);c.fillStyle='#f0490f';c.fillRect(lx-z0*.75,yy-z0*.75,z0*1.5,z0*1.5);
  c.fillStyle='#141414';const z=Math.max(13,Math.min(23,w*.0225));c.font=`600 ${z}px IT,sans-serif`;c.textBaseline='bottom';ys.forEach((s,i)=>{const x=x0+(x1-x0)*i/3;c.textAlign=i===3?'right':'left';c.fillText(s,x+(i===3?-9:9),h-10)})};
 measure();
-let at=0,pa=0;const loop=t=>{lenis?.raf(t);tick(t);const quiet=t-still>140;if(quiet)flag('sc',false);if(!calm&&scrollY<H*1.7&&t-pa>32&&(quiet||at<1950)){at+=Math.min(60,t-pa||16);pa=t;paint(at)}else if(!quiet)pa=t;requestAnimationFrame(loop)};requestAnimationFrame(loop);
+const faces=[...document.querySelectorAll('.face')].map(f=>({f,x:0,y:0,tx:0,ty:0}));let mx=null,my=0,nb=2600;
+addEventListener('pointermove',v=>{mx=v.clientX;my=v.clientY},{passive:true});
+const eyes=t=>{if(t>nb){nb=t+2400+Math.random()*3800;for(const o of faces){o.f.classList.add('bl');setTimeout(()=>o.f.classList.remove('bl'),110)}}
+ for(const o of faces){if(o.f.parentNode.className==='mark'&&scrollY+H<document.body.scrollHeight-H)continue;if(mx===null){o.tx=Math.sin(t*.0006)*.8;o.ty=Math.sin(t*.0009)*.35}else if(!o.n||t-o.n>90){o.n=t;const r=o.f.getBoundingClientRect(),dx=mx-r.left-r.width/2,dy=my-r.top-r.height/2,d=Math.hypot(dx,dy)||1,k=Math.min(1,d/(r.width*.6+60));o.tx=dx/d*k;o.ty=dy/d*k}
+ const nx=o.x+(o.tx-o.x)*.12,ny=o.y+(o.ty-o.y)*.12;if(Math.abs(nx-o.x)+Math.abs(ny-o.y)>.0015){o.x=nx;o.y=ny;o.f.style.setProperty('--ex',nx.toFixed(3));o.f.style.setProperty('--ey',ny.toFixed(3))}}};
+let at=0,pa=0;const loop=t=>{lenis?.raf(t);tick(t);if(!calm)eyes(t);const quiet=t-still>140;if(quiet)flag('sc',false);if(!calm&&scrollY<H*1.7&&t-pa>32&&(quiet||at<1950)){at+=Math.min(60,t-pa||16);pa=t;paint(at)}else if(!quiet)pa=t;requestAnimationFrame(loop)};requestAnimationFrame(loop);
 if(calm){const s=()=>paint(0);s();addEventListener('resize',s);document.fonts?.ready.then(s)}
 const dn=()=>$('no').innerHTML=[...notes].sort((a,b)=>b.at-a.at).map(n=>`<div class="no"><p>${e(n.text)}</p><button data-n="${e(n.id)}">Удалить</button></div>`).join('');
 $('txt').value=ls('radar-draft')||'';$('txt').oninput=()=>ls('radar-draft',$('txt').value);
